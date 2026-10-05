@@ -1,0 +1,1 @@
+ghost-regex namespace verification for Open VSX. Owner: XLKA11.
